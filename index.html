@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>구현채 | 자기소개</title>
+  <meta name="description" content="성균관대학교 글로벌경영학과 구현채의 자기소개 웹사이트입니다. 관심사, 작업물, 연락처를 한 곳에서 확인할 수 있어요.">
+  <!-- CSS 파일 연결 -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 바로가기</a>
+
+  <header class="site-header">
+    <div class="container container--wide header-row">
+      <a class="brand" href="index.html" aria-label="홈으로">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">Gueunchae</span>
+      </a>
+
+      <nav class="nav" aria-label="주요 메뉴">
+        <a class="nav-link" href="#about">소개</a>
+        <a class="nav-link" href="#highlights">하이라이트</a>
+        <a class="nav-link" href="#links">작업물</a>
+        <a class="nav-link" href="#contact">연락</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button" id="themeToggle" type="button" aria-label="테마 전환" aria-pressed="false" title="테마 전환">
+          <span class="icon" aria-hidden="true">◐</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container container--wide hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker">성균관대학교 글로벌경영학과 · 24학번</p>
+          <h1 class="hero-title">안녕하세요, <span class="hero-accent">구현채</span>입니다.</h1>
+          <p class="hero-subtitle">사람과 브랜드를 이해하고, 좋은 경험을 설계하는 것에 관심이 있어요. 이 페이지는 저를 빠르게 소개하는 공간입니다.</p>
+
+          <div class="hero-cta">
+            <a class="button button--primary" href="#contact">연락하기</a>
+            <a class="button button--ghost" href="#links">작업물 보기</a>
+          </div>
+
+          <ul class="hero-meta" aria-label="간단 정보">
+            <li><span class="pill">관심사</span> 마케팅 · 기획 · 데이터</li>
+            <li><span class="pill">좋아하는 것</span> 카페 · 여행 · 사진</li>
+          </ul>
+        </div>
+
+        <div class="hero-card" aria-label="프로필 카드">
+          <div class="profile">
+            <img class="profile-avatar" src="1.jpg" alt="프로필 사진">
+            <div class="profile-text">
+              <p class="profile-name">구현채</p>
+              <p class="profile-role">Global Business Administration</p>
+            </div>
+          </div>
+
+          <div class="stats" aria-label="요약">
+            <div class="stat">
+              <p class="stat-label">현재</p>
+              <p class="stat-value">대학생</p>
+            </div>
+            <div class="stat">
+              <p class="stat-label">프로젝트</p>
+              <p class="stat-value">취미 페이지 3개</p>
+            </div>
+            <div class="stat">
+              <p class="stat-label">업데이트</p>
+              <p class="stat-value">2026</p>
+            </div>
+          </div>
+
+          <p class="hero-note">프로필 사진은 `1.jpg`를 사용 중이에요. 원하면 다른 사진으로 바꿔드릴게요.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container container--wide">
+        <div class="section-head">
+          <h2>소개</h2>
+          <p class="section-desc">저를 한 문장으로 설명하면 “관찰 → 정리 → 실행”을 좋아하는 사람입니다.</p>
+        </div>
+
+        <div class="grid grid--2">
+          <article class="card">
+            <h3 class="card-title">제가 좋아하는 방식</h3>
+            <ul class="list">
+              <li>문제를 작게 쪼개고, 우선순위를 정해 실행하기</li>
+              <li>사용자 입장에서 “왜?”를 먼저 질문하기</li>
+              <li>결과를 기록해서 다음에 더 빠르게 개선하기</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3 class="card-title">지금 배우는 것</h3>
+            <ul class="list">
+              <li>기초 웹 제작(HTML/CSS/JS)로 아이디어 빠르게 시각화하기</li>
+              <li>콘텐츠를 구조화해서 전달력 높이기</li>
+              <li>작은 프로젝트를 끝까지 완성하는 습관</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="highlights">
+      <div class="container container--wide">
+        <div class="section-head">
+          <h2>하이라이트</h2>
+          <p class="section-desc">짧게 보는 저의 키워드 3가지입니다.</p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="card card--soft">
+            <p class="badge">키워드 01</p>
+            <h3 class="card-title">꾸준함</h3>
+            <p class="card-body">작게 시작해도 기록하고 반복해서 완성도를 올리는 편이에요.</p>
+          </article>
+          <article class="card card--soft">
+            <p class="badge">키워드 02</p>
+            <h3 class="card-title">관찰</h3>
+            <p class="card-body">사람들이 어떤 지점에서 “편하다/불편하다”를 느끼는지 유심히 봐요.</p>
+          </article>
+          <article class="card card--soft">
+            <p class="badge">키워드 03</p>
+            <h3 class="card-title">정리</h3>
+            <p class="card-body">복잡한 내용을 구조화해서 한 번에 이해되도록 만드는 걸 좋아해요.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="links">
+      <div class="container container--wide">
+        <div class="section-head">
+          <h2>작업물 / 취미</h2>
+          <p class="section-desc">지금은 취미 페이지 3개가 있어요. 앞으로 프로젝트를 여기로 계속 추가해볼 수 있습니다.</p>
+        </div>
+
+        <div class="grid grid--3">
+          <a class="card card--link" href="cafe-tour.html">
+            <div class="card-link-top">
+              <span class="card-icon" aria-hidden="true">☕</span>
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3 class="card-title">카페 투어</h3>
+            <p class="card-body">최애 카페 Top3와 간단 후기.</p>
+          </a>
+          <a class="card card--link" href="travel.html">
+            <div class="card-link-top">
+              <span class="card-icon" aria-hidden="true">✈️</span>
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3 class="card-title">여행</h3>
+            <p class="card-body">여행 기록을 사진과 함께 정리하는 공간.</p>
+          </a>
+          <a class="card card--link" href="photography.html">
+            <div class="card-link-top">
+              <span class="card-icon" aria-hidden="true">📷</span>
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3 class="card-title">사진</h3>
+            <p class="card-body">좋아하는 순간을 담아두는 곳.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--contact" id="contact">
+      <div class="container container--wide">
+        <div class="section-head">
+          <h2>연락</h2>
+          <p class="section-desc">간단히 인사만 남겨도 좋아요.</p>
+        </div>
+
+        <div class="grid grid--2">
+          <article class="card">
+            <h3 class="card-title">빠른 인사</h3>
+            <p class="card-body">버튼을 누르면 짧은 인사 메시지가 보여요.</p>
+            <button id="helloBtn" type="button">인사하기</button>
+            <p id="message" role="status" aria-live="polite"></p>
+          </article>
+
+          <article class="card">
+            <h3 class="card-title">연락처</h3>
+            <p class="card-body">아래를 내 정보로 바꿔두면 더 완성도 있어 보여요.</p>
+            <div class="contact-list">
+              <button class="contact-item" type="button" data-copy="example@email.com">
+                <span class="contact-label">이메일</span>
+                <span class="contact-value">example@email.com</span>
+                <span class="contact-action" aria-hidden="true">복사</span>
+              </button>
+              <a class="contact-item contact-item--link" href="#" aria-disabled="true">
+                <span class="contact-label">인스타</span>
+                <span class="contact-value">추가 예정</span>
+                <span class="contact-action" aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <p class="fineprint">팁: 이메일은 클릭/복사 가능하게 해두면 연락이 훨씬 쉬워져요.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container container--wide footer-row">
+      <p>© 2026 구현채. 자기소개 웹사이트</p>
+      <a class="footer-top" href="#main">맨 위로</a>
+    </div>
+  </footer>
+
+  <!-- JavaScript 파일 연결 (맨 아래에 두는 것이 좋음) -->
+  <script src="script.js"></script>
+</body>
+</html>
